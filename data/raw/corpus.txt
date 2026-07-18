@@ -1,0 +1,39 @@
+Artificial Intelligence is a branch of computer science.
+
+Machine learning allows computers to learn from data.
+
+Deep learning uses neural networks with many layers.
+
+Natural language processing enables computers to understand human language.
+
+Python is a popular programming language for machine learning.
+
+Transformers are neural network architectures used in modern language models.
+
+Attention mechanisms help models focus on relevant information.
+
+A language model predicts the next token in a sequence.
+
+The capital of France is Paris.
+
+The capital of Germany is Berlin.
+
+The capital of Bangladesh is Dhaka.
+
+The sun rises in the east and sets in the west.
+
+Data science combines statistics, programming, and domain knowledge.
+
+Software engineering involves designing, developing, and maintaining software systems.
+
+A database stores and organizes information efficiently.
+
+Cloud computing provides computing resources over the internet.
+
+Cybersecurity protects systems from unauthorized access.
+
+Artificial Intelligence is transforming many industries.
+
+Large language models are trained on massive amounts of text.
+
+Small language models can be trained on smaller datasets and require fewer resources.
